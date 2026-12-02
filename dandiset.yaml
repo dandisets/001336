@@ -50,7 +50,7 @@ assetsSummary:
   - Units
   - ProcessingModule
 citation: Johnson, Erik; Acha, Chris (2026) Neuromodulation in neural organoids with
-  shell MEAs (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001336/draft
+  shell MEAs (Version 0.261202.2052) [Data set]. DANDI Archive. https://doi.org/10.48324/dandi.001336/0.261202.2052
 contributor:
 - affiliation:
   - identifier: https://ror.org/029pp9z10
@@ -121,6 +121,7 @@ contributor:
   - dcite:Funder
   schemaKey: Organization
 dateCreated: '2025-02-14T21:58:04.437029+00:00'
+datePublished: '2026-12-02T20:52:08.285122+00:00'
 description: "Neural organoids (NOs) have emerged as important tissue engineering
   models for brain sciences and biocomputing. Establishing reliable relationships
   between stimulation and recording traces of electrical activity is essential to
@@ -138,8 +139,9 @@ description: "Neural organoids (NOs) have emerged as important tissue engineerin
   broad relevance to biomedical engineering and biocomputing. \nThis dataset includes
   recordings from 3 and 16-channel Shell MEAs from neural organoids, including baselines
   and in response to stimulation. "
+doi: 10.48324/dandi.001336/0.261202.2052
 ethicsApproval: []
-id: DANDI:001336/draft
+id: DANDI:001336/0.261202.2052
 identifier: DANDI:001336
 keywords:
 - neural organoid
@@ -149,9 +151,21 @@ keywords:
 license:
 - spdx:CC-BY-4.0
 manifestLocation:
-- https://api.dandiarchive.org/api/dandisets/001336/versions/draft/assets/
+- https://dandiarchive.s3.amazonaws.com/dandisets/001336/0.261202.2052/assets.yaml
 name: Neuromodulation in neural organoids with shell MEAs
 protocol: []
+publishedBy:
+  endDate: '2026-12-02T20:52:08.285122+00:00'
+  id: urn:uuid:4bfb2903-b659-46af-8a32-3a7366457280
+  name: DANDI publish
+  schemaKey: PublishActivity
+  startDate: '2026-12-02T20:52:08.285122+00:00'
+  wasAssociatedWith:
+  - id: urn:uuid:a435d64d-dadf-438a-b624-be8879040a0c
+    identifier: RRID:SCR_017571
+    name: DANDI API
+    schemaKey: Software
+    version: 0.1.0
 relatedResource:
 - identifier: doi:10.1002/adhm.202503773
   name: 3D Neuromodulation in Neural Organoids with Shell MEAs
@@ -160,11 +174,12 @@ relatedResource:
   resourceType: dcite:JournalArticle
   schemaKey: Resource
   url: https://doi.org/10.1002/adhm.202503773
+releaseNotes: Updated project metadata.
 repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.6.9
 studyTarget:
 - Development of novel electrodes for in vitro systems.
-url: https://dandiarchive.org/dandiset/001336/draft
-version: draft
+url: https://dandiarchive.org/dandiset/001336/0.261202.2052
+version: 0.261202.2052
 wasGeneratedBy: []
